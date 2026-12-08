@@ -1,0 +1,14 @@
+C:\Users\pc\Documents\licencePro\programmation_c#\gestionTransit\gestion_transit\obj\Debug\net10.0\gestion_transit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\Documents\licencePro\programmation_c#\gestionTransit\gestion_transit\obj\Debug\net10.0\gestion_transit.AssemblyInfoInputs.cache
+C:\Users\pc\Documents\licencePro\programmation_c#\gestionTransit\gestion_transit\obj\Debug\net10.0\gestion_transit.AssemblyInfo.cs
+C:\Users\pc\Documents\licencePro\programmation_c#\gestionTransit\gestion_transit\obj\Debug\net10.0\gestion_transit.csproj.CoreCompileInputs.cache
+C:\Users\pc\Documents\licencePro\programmation_c#\gestionTransit\gestion_transit\bin\Debug\net10.0\gestion_transit.exe
+C:\Users\pc\Documents\licencePro\programmation_c#\gestionTransit\gestion_transit\bin\Debug\net10.0\gestion_transit.deps.json
+C:\Users\pc\Documents\licencePro\programmation_c#\gestionTransit\gestion_transit\bin\Debug\net10.0\gestion_transit.runtimeconfig.json
+C:\Users\pc\Documents\licencePro\programmation_c#\gestionTransit\gestion_transit\bin\Debug\net10.0\gestion_transit.dll
+C:\Users\pc\Documents\licencePro\programmation_c#\gestionTransit\gestion_transit\bin\Debug\net10.0\gestion_transit.pdb
+C:\Users\pc\Documents\licencePro\programmation_c#\gestionTransit\gestion_transit\obj\Debug\net10.0\gestion_transit.dll
+C:\Users\pc\Documents\licencePro\programmation_c#\gestionTransit\gestion_transit\obj\Debug\net10.0\refint\gestion_transit.dll
+C:\Users\pc\Documents\licencePro\programmation_c#\gestionTransit\gestion_transit\obj\Debug\net10.0\gestion_transit.pdb
+C:\Users\pc\Documents\licencePro\programmation_c#\gestionTransit\gestion_transit\obj\Debug\net10.0\gestion_transit.genruntimeconfig.cache
+C:\Users\pc\Documents\licencePro\programmation_c#\gestionTransit\gestion_transit\obj\Debug\net10.0\ref\gestion_transit.dll
