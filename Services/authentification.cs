@@ -26,10 +26,14 @@ public class Authentification
         }
      };
     }
-
+    //retourne les utilisateurs si les informations sont correctes sinon null
     public Utilisateur? SeConnecter(string nomUtilisateur, string motDePasse)
     {
         return _utilisateurs.FirstOrDefault(u =>
         u.NomUtilisateur.Equals(nomUtilisateur, StringComparison.OrdinalIgnoreCase) && u.MotDePasse == motDePasse);
+    }
+    public void Deconnecter()
+    {
+        UtilisateurConnecte = null;
     }
 }

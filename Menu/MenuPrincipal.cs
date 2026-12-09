@@ -56,6 +56,7 @@ public class MenuPrincipal
 
                 case "0":
                     deconnecte = true; // Fait sortir de la boucle "while" -> retour à la connexion
+                    break;
 
                 default:
                     // Exécuté si l'utilisateur tape autre chose que 0, 1, 2, 3, 4, 5 ou 6
