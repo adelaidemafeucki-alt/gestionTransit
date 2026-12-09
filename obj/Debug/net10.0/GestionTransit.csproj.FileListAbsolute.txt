@@ -1,0 +1,15 @@
+C:\Users\hp-elite\Downloads\GestionTransit_Module_Colis_Design\GestionTransit\bin\Debug\net10.0\GestionTransit.exe
+C:\Users\hp-elite\Downloads\GestionTransit_Module_Colis_Design\GestionTransit\bin\Debug\net10.0\GestionTransit.deps.json
+C:\Users\hp-elite\Downloads\GestionTransit_Module_Colis_Design\GestionTransit\bin\Debug\net10.0\GestionTransit.runtimeconfig.json
+C:\Users\hp-elite\Downloads\GestionTransit_Module_Colis_Design\GestionTransit\bin\Debug\net10.0\GestionTransit.dll
+C:\Users\hp-elite\Downloads\GestionTransit_Module_Colis_Design\GestionTransit\bin\Debug\net10.0\GestionTransit.pdb
+C:\Users\hp-elite\Downloads\GestionTransit_Module_Colis_Design\GestionTransit\obj\Debug\net10.0\GestionTransit.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp-elite\Downloads\GestionTransit_Module_Colis_Design\GestionTransit\obj\Debug\net10.0\GestionTransit.AssemblyInfoInputs.cache
+C:\Users\hp-elite\Downloads\GestionTransit_Module_Colis_Design\GestionTransit\obj\Debug\net10.0\GestionTransit.AssemblyInfo.cs
+C:\Users\hp-elite\Downloads\GestionTransit_Module_Colis_Design\GestionTransit\obj\Debug\net10.0\GestionTransit.csproj.CoreCompileInputs.cache
+C:\Users\hp-elite\Downloads\GestionTransit_Module_Colis_Design\GestionTransit\obj\Debug\net10.0\GestionTransit.dll
+C:\Users\hp-elite\Downloads\GestionTransit_Module_Colis_Design\GestionTransit\obj\Debug\net10.0\refint\GestionTransit.dll
+C:\Users\hp-elite\Downloads\GestionTransit_Module_Colis_Design\GestionTransit\obj\Debug\net10.0\GestionTransit.pdb
+C:\Users\hp-elite\Downloads\GestionTransit_Module_Colis_Design\GestionTransit\obj\Debug\net10.0\GestionTransit.genruntimeconfig.cache
+C:\Users\hp-elite\Downloads\GestionTransit_Module_Colis_Design\GestionTransit\obj\Debug\net10.0\ref\GestionTransit.dll
+C:\Users\hp-elite\Downloads\GestionTransit_Module_Colis_Design\GestionTransit\obj\Debug\net10.0\GestionT.9D71EB31.Up2Date
