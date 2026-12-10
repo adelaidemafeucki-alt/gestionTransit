@@ -1,0 +1,7 @@
+using GestionTransit.Helpers; using GestionTransit.Services;
+namespace GestionTransit.Views;
+public sealed class StatistiquesView
+{
+ public void Afficher(StatistiquesService s){ConsoleUI.Header("Tableau de bord analytique","Vue synthétique des opérations");Console.ForegroundColor=ConsoleColor.Cyan;Console.WriteLine("  ┌──────────────────────────────┬──────────────────────────────┐");Console.WriteLine($"  │ CLIENTS          {s.Clients,10} │ COLIS ENREGISTRÉS {s.Total,10} │");Console.WriteLine("  ├──────────────────────────────┼──────────────────────────────┤");Console.WriteLine($"  │ EN TRANSIT       {s.EnTransit,10} │ ARRIVÉS           {s.Arrives,10} │");Console.WriteLine($"  │ LIVRÉS           {s.Livres,10} │ NON PAYÉS         {s.NonPayes,10} │");Console.WriteLine("  └──────────────────────────────┴──────────────────────────────┘");Console.ResetColor();ConsoleUI.Section("INDICATEURS FINANCIERS");Console.WriteLine($"  Paiements enregistrés : {s.NombrePaiements}\n  Total encaissé        : {s.TotalEncaisse:N0} FCFA");ConsoleUI.Section("RÉPARTITION DES COLIS");Barre("Enregistrés",s.Enregistres,s.Total);Barre("En transit",s.EnTransit,s.Total);Barre("Arrivés",s.Arrives,s.Total);Barre("Livrés",s.Livres,s.Total);}
+ private static void Barre(string nom,int n,int total){int longueur=total==0?0:(int)Math.Round(30.0*n/total);Console.Write($"  {nom,-14} ");Console.ForegroundColor=ConsoleColor.Green;Console.Write(new string('█',longueur));Console.ResetColor();Console.WriteLine($" {n}");}
+}

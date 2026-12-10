@@ -1,0 +1,7 @@
+using GestionTransit.Helpers; using GestionTransit.Models; using GestionTransit.Services;
+namespace GestionTransit.Views;
+public sealed class ColisView
+{
+ public void Liste(IEnumerable<Colis> cs){ConsoleUI.Header("Registre des colis");ConsoleUI.Table(["Code","Expéditeur","Destinataire","Poids kg","Destination","Frais FCFA","Statut","Paiement"],cs.Select(c=>new[]{c.CodeSuivi,c.Expediteur.NomComplet,c.Destinataire.NomComplet,c.Poids.ToString("N2"),c.VilleDestination,c.Montant.ToString("N0"),DocumentPdfService.Libelle(c.Statut),c.EstPaye?"Payé":"Non payé"}));}
+ public void Details(Colis c){ConsoleUI.Header("Détails du colis",c.CodeSuivi);ConsoleUI.Section("EXPÉDITEUR");Console.WriteLine($"  {c.Expediteur.NomComplet} ({c.Expediteur.Telephone})\n  Adresse : {c.Expediteur.Adresse}");ConsoleUI.Section("DESTINATAIRE (FICHE INDÉPENDANTE)");Console.WriteLine($"  {c.Destinataire.NomComplet} ({c.Destinataire.Telephone})\n  Adresse : {c.Destinataire.Adresse}\n  Ville : {c.Destinataire.Ville}");ConsoleUI.Section("TRANSPORT");Console.WriteLine($"  Trajet : {c.VilleDepart} → {c.VilleDestination}\n  Poids : {c.Poids:N2} kg | Frais : {c.Montant:N0} FCFA\n  Port : {c.TypePort} | Statut : {DocumentPdfService.Libelle(c.Statut)} | Paiement : {(c.EstPaye?"Payé":"Non payé")}");ConsoleUI.Section("HISTORIQUE");foreach(var h in c.Historique)Console.WriteLine($"  {h.DateModification:dd/MM/yyyy HH:mm} | {DocumentPdfService.Libelle(h.NouveauStatut)} | {h.ModifiePar}");}
+}

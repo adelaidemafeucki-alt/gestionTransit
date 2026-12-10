@@ -1,0 +1,6 @@
+using GestionTransit.Services; using GestionTransit.Views; using GestionTransit.Helpers;
+namespace GestionTransit.Controllers;
+public sealed class ClientController(ClientService service,ClientView view)
+{
+ public void Menu(){while(true){ConsoleUI.Header("Gestion des clients");Console.WriteLine("  [1] Ajouter un client\n  [2] Liste des clients\n  [3] Rechercher un client\n  [4] Modifier un client\n  [0] Retour");switch(ConsoleUI.Read("Choix")){case"1":try{var x=view.Saisie("Nouveau client");var c=service.Ajouter(x.nom,x.prenom,x.tel,x.adresse);ConsoleUI.Success($"Client CL-{c.IdClient:000} créé.");}catch(Exception e){ConsoleUI.Error(e.Message);}ConsoleUI.Pause();break;case"2":view.Liste(service.Lister());ConsoleUI.Pause();break;case"3":var q=ConsoleUI.Read("Nom, prénom ou téléphone");view.Liste(service.Rechercher(q));ConsoleUI.Pause();break;case"4":var id=ConsoleUI.ReadInt("ID client",1);var client=service.Rechercher(id);if(client is null)ConsoleUI.Error("Client introuvable.");else try{var x=view.Saisie("Modification du client");service.Modifier(client,x.nom,x.prenom,x.tel,x.adresse);ConsoleUI.Success("Informations mises à jour.");}catch(Exception e){ConsoleUI.Error(e.Message);}ConsoleUI.Pause();break;case"0":return;default:ConsoleUI.Error("Choix invalide.");ConsoleUI.Pause();break;}}}
+}
