@@ -51,7 +51,10 @@ public class MenuPrincipal
                     break;
 
                 case "6":
-                    AfficherMessageAttente("Statistiques"); 
+                    // Instancie le menu des statistiques en passant la liste des colis
+                    var menuStatistiques = new MenuStatistique(_colis);
+                    // Appelle la méthode pour afficher les statistiques
+                    menuStatistiques.Afficher();
                     break;
 
                 case "0":
